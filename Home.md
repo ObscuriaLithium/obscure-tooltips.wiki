@@ -2,8 +2,7 @@
 
 The information provided here is intended to help understand the core concepts of the mod and customize it to your needs. It is recommended to browse the pages sequentially to avoid missing important details.
 
->⚠️ **Warning:** This wiki is relevant only for **version 3.0.0 and above**.
-Older versions are incomplete and may be unstable.
+>⚠️ **Warning:** This wiki is relevant only for **version 3.0.0 and above**.<br>Older versions are incomplete and may be unstable.
 
 # Core Concept
 
