@@ -2,6 +2,9 @@
 
 The information provided here is intended to help understand the core concepts of the mod and customize it to your needs. It is recommended to browse the pages sequentially to avoid missing important details.
 
+>⚠️ **Warning:** This wiki is relevant only for **version 3.0.0 and above**.
+Older versions are incomplete and may be unstable.
+
 # Core Concept
 
 Obscure Tooltips is designed not only as a fully data-driven mod but also with a **modular approach** to content creation and management. Designing a tooltip is like using a **constructor**: complex elements are built from smaller building blocks to ensure better support, flexibility, and reusability. You can not only assemble compositions from these blocks but also create entirely new ones.
