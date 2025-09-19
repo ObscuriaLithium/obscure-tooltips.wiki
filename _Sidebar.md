@@ -1,7 +1,7 @@
 ## Contents
 
 - **Home**
-  - [**Introduction**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki#welcome-to-the-obscure-tooltips-wiki)
+  - [**Introduction**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki)
   - [**Core Concept**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki#core-concept)
 - **Tooltip Elements**
   - [**Panels**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Elements#panels)
