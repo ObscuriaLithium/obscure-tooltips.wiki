@@ -15,6 +15,7 @@
 - **Tooltip Definitions**
   - [**JSON Format**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Definitions)
 - **Tooltip Filters**
+  - [**JSON Format**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Filters)
 
 ## Example Usage
 
