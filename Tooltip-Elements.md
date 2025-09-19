@@ -1,8 +1,8 @@
 # Panels
 
-Panels define the visual background of a tooltip and serve as the foundation for text and other elements.
-
 Resource Pack Directory: `assets/<modid>/tooltips/element/panel/`
+
+Panels define the visual background of a tooltip and serve as the foundation for text and other elements.
 
 ### 1. [Blank Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/panel/BlankPanel.kt)
 
