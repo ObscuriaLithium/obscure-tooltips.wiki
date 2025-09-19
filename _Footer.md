@@ -1,1 +1,1 @@
-**Got any questions or suggestions?** Join the conversation on the [Obscuria Collection Discord Server](https://dsc.gg/obscuria).
+💬 **Got any questions or suggestions?** Join the conversation on the [Obscuria Collection Discord Server](https://dsc.gg/obscuria).
