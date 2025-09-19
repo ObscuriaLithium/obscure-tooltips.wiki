@@ -1,4 +1,4 @@
-### Contents
+## Contents
 
 - **Home**
   - [**Introduction**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki#welcome-to-the-obscure-tooltips-wiki)
@@ -15,6 +15,6 @@
 - **Tooltip Definitions**
 - **Tooltip Filters**
 
-### Example Usage
+## Example Usage
 
 To see all features in action, check out the built-in Obscuria Tooltips resource pack (found in assets/).
