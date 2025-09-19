@@ -17,4 +17,4 @@
 
 ## Example Usage
 
-To see all features in action, check out the built-in Obscuria Tooltips resource pack (found in assets/).
+To see all features in action, check out the built-in Obscuria Tooltips resource pack (found in [assets/](https://github.com/ObscuriaLithium/obscure-tooltips/tree/master/common/src/main/resources)).
