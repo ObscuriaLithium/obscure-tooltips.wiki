@@ -18,3 +18,7 @@
 ## Example Usage
 
 To see all features in action, check out the built-in Obscuria Tooltips resource pack (found in [assets/](https://github.com/ObscuriaLithium/obscure-tooltips/tree/master/common/src/main/resources)).
+
+## Overriding
+
+If you want to completely disable the built-in tooltips from the mod, you can override the Obscure Tooltips definition files in your resource pack. Just follow the standard Minecraft resource override rules and apply the `obscure_tooltips:never` filter. This ensures that none of the default styles will ever be applied to any item.
