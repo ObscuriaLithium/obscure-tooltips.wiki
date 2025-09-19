@@ -1,6 +1,6 @@
 Resource Pack Directory: `assets/<modid>/tooltips/style/`
 
-Style files simply combine elements to define the visual appearance of a style. In the example below, elements are referenced from `assets/obscure_tooltips/tooltips/element/<element_id>/default.json`. Here, `<element_id>` can be `panel`, `frame`, `slot`, `icon`, etc.
+Style files simply combine elements to define the visual appearance of a style. In the example below, elements are referenced from `assets/obscure_tooltips/tooltips/element/<kind>/default.json`. Here, `<kind>` can be `panel`, `frame`, `slot`, `icon`, etc.
 
 ```yaml
 {
