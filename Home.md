@@ -6,7 +6,7 @@ The information provided here is intended to help understand the core concepts o
 
 # Core Concept
 
-Obscure Tooltips is designed not only as a fully data-driven mod but also with a **modular approach** to content creation and management. Designing a tooltip is like using a **constructor**: complex elements are built from smaller building blocks to ensure better support, flexibility, and reusability. You can not only assemble compositions from these blocks but also create entirely new ones.
+Obscure Tooltips is a fully data-driven mod with a **modular approach** to content. Tooltips are built like with a **constructor**: complex elements combine smaller blocks for flexibility, reusability, and easy customization – you can assemble existing parts or create entirely new ones.
 
 - The smallest building blocks are [Panels](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/1.-Tooltip-Elements#panels), [Frames](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/1.-Tooltip-Elements#frames), [Slots](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/1.-Tooltip-Elements#slots), [Icons](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/1.-Tooltip-Elements#icons), and [Effects](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/1.-Tooltip-Elements#effects) – JSON files that define how each element looks. These elements are **visual definitions only**: they don’t know how or where they will be used, only how they appear.
 
