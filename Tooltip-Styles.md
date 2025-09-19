@@ -1,5 +1,7 @@
 Resource Pack Directory: `assets/<modid>/tooltips/style/`
 
+Style files simply combine elements to define the visual appearance of a style. In the example below, elements are referenced from `assets/obscure_tooltips/tooltips/element/<element_id>/default.json`. Here, `<element_id>` can be `panel`, `frame`, `slot`, `icon`, etc.
+
 ```yaml
 {
   "panel": "obscure_tooltips:default", # Optional
@@ -9,6 +11,8 @@ Resource Pack Directory: `assets/<modid>/tooltips/style/`
   "effects": []
 }
 ```
+
+Note that while the effects array can be empty, it is **not optional** and must be explicitly included, even if empty.
 
 # Style Merging (Fallback)
 
