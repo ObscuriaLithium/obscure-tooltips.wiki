@@ -11,9 +11,9 @@
   - [**Effects**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Elements#effects)
 - **Tooltip Styles**
   - [**JSON Format**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Styles)
-  - [**Fallback System**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Styles#style-merging-fallback)
 - **Tooltip Definitions**
   - [**JSON Format**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Definitions)
+  - [**Fallback System**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Definitions#style-merging-fallback)
 - **Tooltip Filters**
   - [**JSON Format**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Filters)
 
