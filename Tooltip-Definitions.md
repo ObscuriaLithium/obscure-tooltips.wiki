@@ -9,3 +9,5 @@ Resource Pack Directory: `assets/<modid>/tooltips/definition/`
   }
 }
 ```
+
+The **priority** field is used in the style fallback system. For more details, see [Style Fallback System](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Styles#style-merging-fallback).
