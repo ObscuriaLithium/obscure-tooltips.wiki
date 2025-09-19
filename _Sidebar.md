@@ -24,3 +24,7 @@ To see all features in action, check out the built-in Obscuria Tooltips resource
 ## Overriding
 
 If you want to completely disable the built-in tooltips from the mod, you can override the Obscure Tooltips definition files in your resource pack. Just follow the standard Minecraft resource override rules and apply the `obscure_tooltips:never` filter. This ensures that none of the default styles will ever be applied to any item.
+
+## Hotswap
+
+While developing a resource pack, you can quickly reload your changes in-game by pressing `F3 + T` inside a Minecraft world.
