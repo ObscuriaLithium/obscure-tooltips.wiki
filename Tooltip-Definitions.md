@@ -12,4 +12,24 @@ Definition files determine which items a style should apply to, based on the spe
 }
 ```
 
-The **priority** field is used in the style fallback system. For more details, see [Style Fallback System](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Styles#style-merging-fallback).
+The **priority** field is used in the style merging system.
+
+# Style Merging (Fallback)
+
+A key feature of Obscure Tooltips is the **style merging system**. When an item matches multiple Definition files, the styles from these definitions are **combined according to the following rules**:
+1. The style with the **highest priority** becomes the base.
+2. Any **empty fields** (i.e., Optional elements not defined) in this base style are filled in from the next style in priority. This process continues through all matching styles, in order of priority.
+3. The **effect lists** from all styles are merged together.
+
+**Why is this useful?**
+
+Suppose you create a `default.json` definition with **minimal priority**, fill in all style elements (panel, frame, slots, icons, etc.), and set its filter to `obscure_tooltips:always`. This style will apply to **all items** by default.
+
+Next, you create an `enchanted.json` definition for enchanted items, assign a style with a **fancy frame** and **glow effects**, but leave other elements (like the panel) empty. You set a **higher priority** and a filter for enchanted items only.
+
+**Now:**
+- All items will use `default.json` as their base style.
+- Enchanted items will **override the base frame** and gain the additional glow effect from `enchanted.json`.
+- Any undefined style fields in `enchanted.json` will **fall back** to the corresponding fields in `default.json`.
+
+This system allows you to **layer styles**, avoid repetition, and easily create complex tooltip designs that automatically adapt to different item types.
