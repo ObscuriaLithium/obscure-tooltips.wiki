@@ -4,7 +4,7 @@ Resource Pack Directory: `assets/<modid>/tooltips/element/panel/`
 
 Panels define the visual background of a tooltip and serve as the foundation for text and other elements.
 
-### 1. [Blank Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/panel/BlankPanel.kt)
+### 1. [Blank Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/panel/BlankPanel.kt)
 
 Renders nothing but prevents fallback to subsequent elements.
 
@@ -14,7 +14,7 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
-### 2. [Color Rect Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/panel/ColorRectPanel.kt)
+### 2. [Color Rect Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/panel/ColorRectPanel.kt)
 
 A rectangular panel with a border styled after the vanilla design. The gradient palette can be customized for both the panel surface and its border.
 
@@ -42,7 +42,7 @@ A rectangular panel with a border styled after the vanilla design. The gradient 
 
 Resource Pack Directory: `assets/<modid>/tooltips/element/frame/`
 
-### 1. [Blank Frame](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/frame/BlankFrame.kt)
+### 1. [Blank Frame](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/frame/BlankFrame.kt)
 
 Renders nothing but prevents fallback to subsequent elements.
 
@@ -52,7 +52,7 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
-### 2. [Nine Sliced Frame](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/frame/NineSlicedFrame.kt)
+### 2. [Nine Sliced Frame](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/frame/NineSlicedFrame.kt)
 
 ```yaml
 {
@@ -67,7 +67,7 @@ Renders nothing but prevents fallback to subsequent elements.
 
 Resource Pack Directory: `assets/<modid>/tooltips/element/slot/`
 
-### 1. [Blank Slot](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/slot/BlankSlot.kt)
+### 1. [Blank Slot](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/slot/BlankSlot.kt)
 
 Renders nothing but prevents fallback to subsequent elements.
 
@@ -77,7 +77,7 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
-### 2. [Color Rect Slot](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/slot/ColorRectSlot.kt)
+### 2. [Color Rect Slot](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/slot/ColorRectSlot.kt)
 
 ```yaml
 {
@@ -98,7 +98,7 @@ Renders nothing but prevents fallback to subsequent elements.
 
 Resource Pack Directory: `assets/<modid>/tooltips/element/icon/`
 
-### 1. [Blank Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/icon/BlankIcon.kt)
+### 1. [Blank Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/BlankIcon.kt)
 
 Renders nothing but prevents fallback to subsequent elements.
 
@@ -108,7 +108,7 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
-### 2. [Static Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/icon/StaticIcon.kt)
+### 2. [Static Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/StaticIcon.kt)
 
 ```yaml
 {
@@ -124,7 +124,7 @@ Renders nothing but prevents fallback to subsequent elements.
 
 Resource Pack Directory: `assets/<modid>/tooltips/element/effect/`
 
-### 1. [Rim Light Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/style/effect/RimLightEffect.kt)
+### 1. [Rim Light Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/effect/RimLightEffect.kt)
 
 ```yaml
 {
