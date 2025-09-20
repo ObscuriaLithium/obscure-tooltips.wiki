@@ -118,6 +118,36 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
+### 3. [Accent Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/AccentIcon.kt)
+
+```yaml
+{
+  "type": "obscure_tooltips:accent",
+  "offset": [ 0.0, 0.0, 0.0 ],       # Optional
+  "scale": 1.0                       # Optional
+}
+```
+
+### 4. [Accent Spin Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/AccentSpinIcon.kt)
+
+```yaml
+{
+  "type": "obscure_tooltips:accent_spin",
+  "offset": [ 0.0, 0.0, 0.0 ],       # Optional
+  "scale": 1.0                       # Optional
+}
+```
+
+### 5. [Accent Burst Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/AccentBurstIcon.kt)
+
+```yaml
+{
+  "type": "obscure_tooltips:accent_burst",
+  "offset": [ 0.0, 0.0, 0.0 ],       # Optional
+  "scale": 1.0                       # Optional
+}
+```
+
 <br>
 
 # Effects
