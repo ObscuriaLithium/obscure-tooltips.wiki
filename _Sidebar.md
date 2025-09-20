@@ -19,7 +19,7 @@
   - [**Filters**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Filters#1-always-filter)
 - **Tooltip Labels**
   - [**JSON Format**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Labels)
-  - [**Label Providers**]
+  - [**Label Providers**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Labels/_edit#1-rarity-label-provider)
 
 ## Example Usage
 
