@@ -16,6 +16,10 @@
   - [**Fallback System**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Definitions#style-merging-fallback)
 - **Tooltip Filters**
   - [**JSON Format**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Filters)
+  - [**Filters**]
+- **Tooltip Labels**
+  - [**JSON Format**](https://github.com/ObscuriaLithium/obscure-tooltips/wiki/Tooltip-Labels)
+  - [**Label Providers**]
 
 ## Example Usage
 
