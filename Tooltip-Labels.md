@@ -21,7 +21,7 @@ For example, the following file will display the **rarity label** for **all item
 ### 1. [Rarity Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/label/RarityLabelProvider.kt)
 
 ```yaml
-{
+"provider": {
   "type": "obscure_tooltips:rarity"
 }
 ```
@@ -29,7 +29,7 @@ For example, the following file will display the **rarity label** for **all item
 ### 2. [Literal Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/label/LiteralLabelProvider.kt)
 
 ```yaml
-{
+"provider": {
   "type": "obscure_tooltips:literal",
   "text": "Some Text"
 }
@@ -38,7 +38,7 @@ For example, the following file will display the **rarity label** for **all item
 ### 3. [Translatable Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/label/TranslatableLabelProvider.kt)
 
 ```yaml
-{
+"provider": {
   "type": "obscure_tooltips:translatable",
   "key": "label.my_mod.some_text"
 }
