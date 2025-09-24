@@ -26,7 +26,7 @@ You can also nest aggregate filters inside one another to create more advanced f
 
 <br>
 
-### 1. [Always Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/AlwaysFilter.kt)
+### 1. [Always Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/AlwaysFilter.java)
 
 ```yaml
 "filter": {
@@ -34,7 +34,7 @@ You can also nest aggregate filters inside one another to create more advanced f
 }
 ```
 
-### 2. [Never Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/NeverFilter.kt)
+### 2. [Never Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/NeverFilter.java)
 
 ```yaml
 "filter": {
@@ -42,7 +42,7 @@ You can also nest aggregate filters inside one another to create more advanced f
 }
 ```
 
-### 3. [All Of Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/AllOfFilter.kt)
+### 3. [All Of Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/AllOfFilter.java)
 
 ```yaml
 "filter": {
@@ -51,7 +51,7 @@ You can also nest aggregate filters inside one another to create more advanced f
 }
 ```
 
-### 4. [Any Of Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/AnyOfFilter.kt)
+### 4. [Any Of Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/AnyOfFilter.java)
 
 ```yaml
 "filter": {
@@ -60,7 +60,7 @@ You can also nest aggregate filters inside one another to create more advanced f
 }
 ```
 
-### 5. [None Of Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/NoneOfFilter.kt)
+### 5. [None Of Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/NoneOfFilter.java)
 
 ```yaml
 "filter": {
@@ -69,19 +69,19 @@ You can also nest aggregate filters inside one another to create more advanced f
 }
 ```
 
-### 6. [Item Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/ItemFilter.kt)
+### 6. [Item Or Tag Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/ItemOrTagFilter.java)
 
 ```yaml
 "filter": {
   "type": "obscure_tooltips:item",
-  "items": [
+  "values": [
     "minecraft:apple",
     "#minecraft:planks"
   ]
 }
 ```
 
-### 7. [Mod Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/ModFilter.kt)
+### 7. [Mod Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/ModFilter.java)
 
 ```yaml
 "filter": {
@@ -93,7 +93,7 @@ You can also nest aggregate filters inside one another to create more advanced f
 }
 ```
 
-### 8. [Enchantment Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/EnchantmentFilter.kt)
+### 8. [Enchantment Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/EnchantmentFilter.java)
 
 ```yaml
 "filter": {
@@ -106,7 +106,7 @@ You can also nest aggregate filters inside one another to create more advanced f
 }
 ```
 
-### 9. [Rarity Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/RarityFilter.kt)
+### 9. [Rarity Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/RarityFilter.java)
 
 ```yaml
 "filter": {
@@ -115,11 +115,20 @@ You can also nest aggregate filters inside one another to create more advanced f
 }
 ```
 
-### 10. [NBT Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/filter/NbtFilter.kt)
+### 10. [NBT Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/NbtFilter.java)
 
 ```yaml
 "filter": {
   "type": "obscure_tooltips:nbt",
   "nbt": "{test_tag:{sub_tag:1}}"
+}
+```
+
+### 11. [Property Filter](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/filter/PropertyFilter.java)
+
+```yaml
+"filter": {
+  "type": "obscure_tooltips:property",
+  "has_foil": true                     # Optional
 }
 ```
