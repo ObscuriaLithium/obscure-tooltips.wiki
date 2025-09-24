@@ -196,7 +196,7 @@ Resource Pack Directory: `assets/<modid>/tooltips/element/effect/`
 }
 ```
 
-### 3. [Inward Particle Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/effect/InvardParticleEffect.java)
+### 3. [Inward Particle Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/effect/InwardParticleEffect.java)
 
 ```yaml
 {
