@@ -18,7 +18,7 @@ For example, the following file will display the **rarity label** for **all item
 
 <br>
 
-### 1. [Rarity Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/label/RarityLabelProvider.kt)
+### 1. [Rarity Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/label/RarityLabelProvider.java)
 
 ```yaml
 "provider": {
@@ -26,7 +26,7 @@ For example, the following file will display the **rarity label** for **all item
 }
 ```
 
-### 2. [Literal Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/label/LiteralLabelProvider.kt)
+### 2. [Literal Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/label/LiteralLabelProvider.java)
 
 ```yaml
 "provider": {
@@ -35,7 +35,7 @@ For example, the following file will display the **rarity label** for **all item
 }
 ```
 
-### 3. [Translatable Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/label/TranslatableLabelProvider.kt)
+### 3. [Translatable Label Provider](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/label/TranslatableLabelProvider.java)
 
 ```yaml
 "provider": {
