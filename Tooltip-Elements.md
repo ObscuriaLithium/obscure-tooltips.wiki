@@ -4,7 +4,7 @@ Resource Pack Directory: `assets/<modid>/tooltips/element/panel/`
 
 Panels define the visual background of a tooltip and serve as the foundation for text and other elements.
 
-### 1. [Blank Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/panel/BlankPanel.kt)
+### 1. [Blank Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/panel/BlankPanel.java)
 
 Renders nothing but prevents fallback to subsequent elements.
 
@@ -14,7 +14,7 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
-### 2. [Color Rect Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/panel/ColorRectPanel.kt)
+### 2. [Color Rect Panel](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/panel/ColorRectPanel.java)
 
 A rectangular panel with a border styled after the vanilla design. The gradient palette can be customized for both the panel surface and its border.
 
@@ -42,7 +42,7 @@ A rectangular panel with a border styled after the vanilla design. The gradient 
 
 Resource Pack Directory: `assets/<modid>/tooltips/element/frame/`
 
-### 1. [Blank Frame](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/frame/BlankFrame.kt)
+### 1. [Blank Frame](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/frame/BlankFrame.java)
 
 Renders nothing but prevents fallback to subsequent elements.
 
@@ -52,7 +52,7 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
-### 2. [Nine Sliced Frame](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/frame/NineSlicedFrame.kt)
+### 2. [Nine Sliced Frame](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/frame/NineSlicedFrame.java)
 
 ```yaml
 {
@@ -67,7 +67,7 @@ Renders nothing but prevents fallback to subsequent elements.
 
 Resource Pack Directory: `assets/<modid>/tooltips/element/slot/`
 
-### 1. [Blank Slot](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/slot/BlankSlot.kt)
+### 1. [Blank Slot](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/slot/BlankSlot.java)
 
 Renders nothing but prevents fallback to subsequent elements.
 
@@ -77,7 +77,7 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
-### 2. [Color Rect Slot](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/slot/ColorRectSlot.kt)
+### 2. [Color Rect Slot](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/slot/ColorRectSlot.java)
 
 ```yaml
 {
@@ -98,7 +98,7 @@ Renders nothing but prevents fallback to subsequent elements.
 
 Resource Pack Directory: `assets/<modid>/tooltips/element/icon/`
 
-### 1. [Blank Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/BlankIcon.kt)
+### 1. [Blank Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/icon/BlankIcon.java)
 
 Renders nothing but prevents fallback to subsequent elements.
 
@@ -108,43 +108,55 @@ Renders nothing but prevents fallback to subsequent elements.
 }
 ```
 
-### 2. [Static Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/StaticIcon.kt)
+### 2. [Static Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/icon/StaticIcon.java)
 
 ```yaml
 {
   "type": "obscure_tooltips:static",
-  "offset": [ 0.0, 0.0, 0.0 ],       # Optional
-  "scale": 1.0                       # Optional
+  "transform": {                     # Optional
+    "offset": [ 0.0, 0.0, 0.0 ],     # Optional
+    "scale": 1.0,                    # Optional
+    "rotation": 0.0                  # Optional
+  }
 }
 ```
 
-### 3. [Accent Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/AccentIcon.kt)
+### 3. [Accent Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/icon/AccentIcon.java)
 
 ```yaml
 {
   "type": "obscure_tooltips:accent",
-  "offset": [ 0.0, 0.0, 0.0 ],       # Optional
-  "scale": 1.0                       # Optional
+  "transform": {                     # Optional
+    "offset": [ 0.0, 0.0, 0.0 ],     # Optional
+    "scale": 1.0,                    # Optional
+    "rotation": 0.0                  # Optional
+  }
 }
 ```
 
-### 4. [Accent Spin Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/AccentSpinIcon.kt)
+### 4. [Accent Spin Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/icon/AccentSpinIcon.java)
 
 ```yaml
 {
   "type": "obscure_tooltips:accent_spin",
-  "offset": [ 0.0, 0.0, 0.0 ],       # Optional
-  "scale": 1.0                       # Optional
+  "transform": {                          # Optional
+    "offset": [ 0.0, 0.0, 0.0 ],          # Optional
+    "scale": 1.0,                         # Optional
+    "rotation": 0.0                       # Optional
+  }
 }
 ```
 
-### 5. [Accent Burst Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/icon/AccentBurstIcon.kt)
+### 5. [Accent Burst Icon](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/icon/AccentBurstIcon.java)
 
 ```yaml
 {
   "type": "obscure_tooltips:accent_burst",
-  "offset": [ 0.0, 0.0, 0.0 ],       # Optional
-  "scale": 1.0                       # Optional
+  "transform": {                           # Optional
+    "offset": [ 0.0, 0.0, 0.0 ],           # Optional
+    "scale": 1.0,                          # Optional
+    "rotation": 0.0                        # Optional
+  }
 }
 ```
 
@@ -154,7 +166,7 @@ Renders nothing but prevents fallback to subsequent elements.
 
 Resource Pack Directory: `assets/<modid>/tooltips/element/effect/`
 
-### 1. [Rim Light Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/effect/RimLightEffect.kt)
+### 1. [Rim Light Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/effect/RimLightEffect.java)
 
 ```yaml
 {
@@ -174,30 +186,35 @@ Resource Pack Directory: `assets/<modid>/tooltips/element/effect/`
 }
 ```
 
-### 2. [Ray Glow Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/effect/RayGlowEffect.kt)
+### 2. [Ray Glow Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/effect/RayGlowEffect.java)
 
 ```yaml
 {
   "type": "obscure_tooltips:ray_glow",
-  "primary_color": "fff00fff",
-  "secondary_color": "ffff5e0f"
+  "primary_color": "#fff00fff",
+  "secondary_color": "#ffff5e0f"
 }
 ```
 
-### 3. [Inward Particle Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/effect/InvardParticleEffect.kt)
+### 3. [Inward Particle Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/effect/InvardParticleEffect.java)
 
 ```yaml
 {
   "type": "obscure_tooltips:inward_particle",
   "particle": {
-    "type": "obscure_tooltips:horizontal_line",
-    "particle_center_color": "#80ff80ff",
-    "particle_edge_color": "#00aa40aa"
+    "type": "obscure_tooltips:line",
+    "center_color": "#80ff80ff",
+    "edge_color": "#00aa40aa",
+    "transform": {                              # Optional
+      "offset": [ 0.0, 0.0, 0.0 ],              # Optional
+      "scale": 1.0,                             # Optional
+      "rotation": 0.0                           # Optional
+    }
   }
 }
 ```
 
-### 4. [Icon Particle Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/kotlin/dev/obscuria/tooltips/client/element/effect/IconParticleEffect.kt)
+### 4. [Icon Particle Effect](https://github.com/ObscuriaLithium/obscure-tooltips/blob/master/common/src/main/java/dev/obscuria/tooltips/client/element/effect/IconParticleEffect.java)
 
 ```yaml
 {
@@ -205,8 +222,11 @@ Resource Pack Directory: `assets/<modid>/tooltips/element/effect/`
   "particle": {
     "type": "obscure_tooltips:texture",
     "texture": "obscure_tooltips:textures/gui/particle/star.png",
-    "offset": [ -0.5, -0.5, 0.0 ],
-    "scale": 1.5
+    "transform": {                                                # Optional
+      "offset": [ -0.5, -0.5, 0.0 ],                              # Optional
+      "scale": 1.5,                                               # Optional
+      "rotation": 0.0                                             # Optional
+    }
   }
 }
 ```
